@@ -1,0 +1,28 @@
+:root {
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --border: #e4e7ee;
+  --text: #1a1d29;
+  --text-muted: #6b7280;
+  --primary: #4338ca;
+  --primary-hover: #3730a3;
+  --good: #16a34a;
+  --warn: #d97706;
+  --bad: #dc2626;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button, input, textarea {
+  font-family: inherit;
+}
